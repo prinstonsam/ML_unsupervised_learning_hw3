@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+submissions/*.csv
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# uv
+uv.lock
